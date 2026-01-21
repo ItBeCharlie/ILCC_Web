@@ -1,0 +1,11 @@
+        .zero 6
+        ld r3, halt
+loop:   mov sp, -1
+shrt:   ldr r2, sp, 0
+        add r2, r2, 1
+        str r2, sp, 0
+        cmp r2, r3
+        brne loop
+        sub sp, sp, 1
+        br shrt
+halt:   .word 0xf000

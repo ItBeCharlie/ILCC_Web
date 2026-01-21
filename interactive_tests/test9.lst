@@ -1,0 +1,20 @@
+LCC.js Assemble/Link/Interpret/Debug Ver 0.1  Mon, Aug 11, 2025, 13:14:24
+DeGennaro, Charles L
+
+Header
+o
+C
+
+Loc   Code
+0000  d010                   mov r0, 0x10
+0001  d020                   mov r0, 0x20
+0002  d030                   mov r0, 0x30
+0003  f000                   halt
+====================================================== Output
+
+========================================== Program statistics
+Input file name          =   .\interactive_tests\test9.a
+Instructions executed    =   4 (hex)    4 (dec)
+Program size             =   4 (hex)    4 (dec)
+Max stack size           =   0 (hex)    0 (dec)
+Load point               =   0 (hex)    0 (dec)

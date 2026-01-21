@@ -1,0 +1,28 @@
+LCC.js Assemble/Link/Interpret/Debug Ver 0.1  Tue, Oct 7, 2025, 20:40:07
+DeGennaro, Charles L
+
+Header
+o
+S 0007
+C
+
+Loc   Code
+                                .start start
+0000  f000       halt:       .word 0xf000            
+0001  21fe       loop:       ld r0, halt
+0002  6380                   ldr r1, sp, 0
+0003  1261                   add r1, r1, 1
+0004  7380                   str r1, sp, 0
+0005  8040                   cmp r1, r0
+0006  03fa                   brnz loop
+0007  bda1       start:      sub sp, sp, 1
+0008  0ff8                   br loop
+                    
+====================================================== Output
+
+========================================== Program statistics
+Input file name          =   .\interactive_tests\comp.a
+Instructions executed    =   2ca042 (hex)    2924610 (dec)
+Program size             =   9 (hex)    65529 (dec)
+Max stack size           =   9 (hex)    9 (dec)
+Load point               =   fff0 (hex)    65520 (dec)

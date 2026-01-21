@@ -1,0 +1,20 @@
+LCC.js Assemble/Link/Interpret/Debug Ver 0.1  Tue, Aug 26, 2025, 19:58:34
+DeGennaro, Charles L
+
+Header
+o
+C
+
+Loc   Code
+0000  2002             ld r0, x
+0001  a000             push r0
+0002  0ffe             br *-1
+0003  f000       x:    halt
+====================================================== Output
+
+========================================== Program statistics
+Input file name          =   .\interactive_tests\push_test.a
+Instructions executed    =   1fffd (hex)    131069 (dec)
+Program size             =   4 (hex)    4 (dec)
+Max stack size           =   fffe (hex)    65534 (dec)
+Load point               =   0 (hex)    0 (dec)

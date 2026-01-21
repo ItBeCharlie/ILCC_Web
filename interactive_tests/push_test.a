@@ -1,0 +1,4 @@
+      ld r0, x
+      push r0
+      br *-1
+x:    halt

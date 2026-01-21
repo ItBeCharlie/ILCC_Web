@@ -1,0 +1,23 @@
+LCC.js Assemble/Link/Interpret/Debug Ver 0.1  Fri, Aug 15, 2025, 23:23:30
+DeGennaro, Charles L
+
+Header
+o
+C
+
+Loc   Code
+                                
+0000  d264               mov r1, 100
+0001  f002       loop:   dout r0
+0002  1021               add r0, r0, 1
+0003  8001               cmp r0, r1
+0004  03fc               brne loop
+0005  f000               halt
+====================================================== Output
+01
+========================================== Program statistics
+Input file name          =   .\interactive_tests\test11.a
+Instructions executed    =   6 (hex)    6 (dec)
+Program size             =   6 (hex)    6 (dec)
+Max stack size           =   0 (hex)    0 (dec)
+Load point               =   0 (hex)    0 (dec)

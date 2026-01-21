@@ -1,0 +1,10 @@
+    
+loop:       ld r0, halt
+            ldr r1, sp, 0
+            add r1, r1, 1
+            str r1, sp, 0
+            cmp r1, r0
+            brnz loop
+start:      sub sp, sp, 1
+            br loop
+halt:       .word 0xf000      
